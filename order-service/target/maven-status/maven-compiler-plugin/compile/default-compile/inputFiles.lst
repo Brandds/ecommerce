@@ -1,0 +1,10 @@
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/EcommerceApplication.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/config/kafka/KafkaProducerConfig.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/controller/OrderController.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/dto/OrderCreatedEvent.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/enuns/OrderStatus.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/model/Order.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/repository/OrderRepository.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/request/CreateOrderRequest.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/service/impl/OrderProducer.java
+/home/brandao/Área de trabalho/ecommerce/order-service/src/main/java/com/ecommerce/service/impl/OrderService.java
